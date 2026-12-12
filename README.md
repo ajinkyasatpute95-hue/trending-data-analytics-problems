@@ -21,6 +21,12 @@ Snapshot taken: **12 December 2026**, from Kaggle's Trending Datasets and live C
 | 11 | [NFL Big Data Bowl 2027: Combine → NFL performance](problems/11-nfl-big-data-bowl-2027.md) | Kaggle Featured Hackathon | Advanced | Tracking data, metric design, sports analytics writeup |
 | 12 | [Early warning for dengue & malaria in Colombia](problems/12-colombia-disease-early-warning.md) | Kaggle Community Competition | Advanced | Forecasting, spatial panel data, public-health analytics |
 
+## New: learning roadmaps
+
+**Fresher or beginner?** Start with [`roadmap/beginner-track.md`](roadmap/beginner-track.md): an 8-step path from Python basics to your first AI app, with free resources and a portfolio plan.
+
+**Already know Python?** [`roadmap/python-ai-ml-roadmap.md`](roadmap/python-ai-ml-roadmap.md) is an 8-stage path through the Python tools and algorithms that matter most for AI/ML right now: uv and Ruff, Polars and DuckDB, PyTorch, a transformer from scratch, LoRA fine-tuning, RAG and agents with MCP, MLOps, and one advanced algorithm (MoE, Mamba, flow matching, GRPO and more). Each stage has a mini-project, and several reuse the problem sets below.
+
 ## How each problem is structured
 
 1. **Context**: the question and why it matters.
@@ -59,6 +65,9 @@ Use [`templates/solution-template.md`](templates/solution-template.md) to write 
 .
 ├── README.md
 ├── problems/              # 12 problem statements
+├── roadmap/
+│   ├── beginner-track.md
+│   └── python-ai-ml-roadmap.md
 ├── templates/
 │   └── solution-template.md
 └── solutions/             # your notebooks and writeups go here
