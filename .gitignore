@@ -1,0 +1,15 @@
+# Downloaded data: don't commit (competition data usually can't be redistributed)
+data/
+*.zip
+*.parquet
+*.sqlite
+*.db
+
+# Python / notebooks
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+
+# Kaggle credentials
+kaggle.json
